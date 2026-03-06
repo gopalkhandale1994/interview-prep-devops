@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+generate_pdf.py
+Interview_Preparation_Complete.pdf
+nul
